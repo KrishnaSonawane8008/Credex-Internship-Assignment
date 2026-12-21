@@ -43,14 +43,14 @@ const MainPage: React.FC = () => {
 
       <main className="flex w-full min-w-0 flex-1 flex-col overflow-hidden">
         <ContentSection>
-          {error && (
+          {/* {error && (
             <div
               role="alert"
               className="mx-auto mb-4 max-w-5xl rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-300"
             >
               {error}
             </div>
-          )}
+          )} */}
 
           {report && <ReportView report={report} />}
         </ContentSection>
