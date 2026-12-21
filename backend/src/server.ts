@@ -14,10 +14,12 @@ const allowedOrigins = [
   process.env.FRONTEND_URL
 ].filter((origin): origin is string => Boolean(origin));
 
-app.use(cors({
-  origin: true,
-  credentials: true,
-}));
+app.use(
+  cors({
+    origin: allowedOrigins,
+    credentials: true,
+  })
+);
 app.use(express.json());
 
 app.use("/api/cost_optimizer", CostOptimizerRouter);
