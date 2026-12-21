@@ -15,10 +15,7 @@ const allowedOrigins = [
 ].filter((origin): origin is string => Boolean(origin));
 
 app.use(
-  cors({
-    origin: allowedOrigins,
-    credentials: true,
-  })
+  cors()
 );
 app.use(express.json());
 

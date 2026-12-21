@@ -82,7 +82,7 @@ export function createApiClient(
 
     refreshPromise = (async () => {
       try {
-        const res = await fetch(`${baseUrl}${refreshPath}`, {
+        const res = await fetch(`${refreshPath}`, {
           method: 'POST',
           credentials: 'include',
           headers: {
