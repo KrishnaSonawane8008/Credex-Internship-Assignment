@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["lines"],
+  "properties": {
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "provider",
+          "modelHint",
+          "requestsPerMonth",
+          "avgInputTokens",
+          "avgOutputTokens",
+          "taskType",
+          "qualityRequirement",
+          "repeatedPrefixPct",
+          "batchablePct",
+          "inferredFields"
+        ],
+        "properties": {
+          "provider": { "type": "string" },
+          "modelHint": { "type": "string" },
+          "requestsPerMonth": { "type": "number", "minimum": 1 },
+          "avgInputTokens": { "type": "number", "minimum": 1 },
+          "avgOutputTokens": { "type": "number", "minimum": 1 },
+          "taskType": { "type": "string" },
+          "qualityRequirement": { "type": "string" },
+          "repeatedPrefixPct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "batchablePct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "inferredFields": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}
